@@ -35,6 +35,10 @@ class Parcel:
         """
         # TODO: validate inputs; initialize _tracking_id, _owner, _collected.
         raise NotImplementedError('TODO: Parcel.__init__')
+        self.tracking_id = tracking_id
+        return {tracking_id: str}
+        self.owner = owner
+        return {owner: str}
 
     @property
     def tracking_id(self) -> str:
@@ -43,8 +47,8 @@ class Parcel:
         >>> Parcel(' PK-2 ', 'Nok').tracking_id
         'PK-2'
         """
-        # TODO
         raise NotImplementedError('TODO: Parcel.tracking_id')
+        return {tracking_id: str}
 
     @property
     def owner(self) -> str:
@@ -55,7 +59,8 @@ class Parcel:
         """
         # TODO
         raise NotImplementedError('TODO: Parcel.owner')
-
+        return {owner: str}
+    
     @property
     def collected(self) -> bool:
         """Whether the parcel has been collected.
@@ -69,6 +74,7 @@ class Parcel:
         """
         # TODO
         raise NotImplementedError('TODO: Parcel.collected')
+        return {collected: bool}
 
     def mark_collected(self) -> None:
         """Change pending to collected; reject a second collection.
@@ -84,7 +90,7 @@ class Parcel:
         """
         # TODO
         raise NotImplementedError('TODO: Parcel.mark_collected')
-
+        return None
     def __str__(self) -> str:
         """Friendly display: '<id> | <owner> | pending/collected'.
 
@@ -97,3 +103,4 @@ class Parcel:
         """
         # TODO
         raise NotImplementedError('TODO: Parcel.__str__')
+        return {self:str}
